@@ -1,0 +1,57 @@
+/* 通用关闭按钮 */
+.modal-close-btn {
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  border-radius: 8px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.modal-close-btn:hover { background: #fee2e2; color: #b91c1c; border-color: #fecaca; }
+
+/* 图片放大灯箱弹窗 */
+.img-lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.img-lightbox-backdrop.hidden { display: none; }
+.img-lightbox-dialog {
+  position: relative;
+  max-width: min(92vw, 1100px);
+  max-height: 90vh;
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.img-lightbox-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+.img-lightbox-pic {
+  max-width: 100%;
+  max-height: calc(90vh - 80px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #fff;
+}

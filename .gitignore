@@ -1,0 +1,29 @@
+# Go build artifacts
+/tiku
+/tiku.exe
+/bin/
+*.test
+*.out
+coverage.out
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw source textbooks/resources (~4.28 GB, excluded from git)
+/题目/
+
+# Extracted dataset images (~975 MB, excluded from git; keep structured JSON)
+/MCP题库数据/**/*.png
+/MCP题库数据/**/*.jpg
+/MCP题库数据/**/*.jpeg
+/MCP题库数据/**/*.gif
+/MCP题库数据/**/*.webp
+/MCP题库数据/**/*.bmp
+/MCP题库数据/**/*.svg
+/MCP题库数据/**/*.wmf
+/MCP题库数据/**/*.emf
+/MCP题库数据/**/images/
+

@@ -1,0 +1,116 @@
+{
+  "subject_id": 30,
+  "subject_name": "DSE 必修数学 (DSE_MATHS_CP)",
+  "book_name": "培生 初中數學與生活【教师资源 英文版】1A",
+  "note": "Multi-level chapter hierarchy: 书名 -> 图1文件夹 (一级) -> 图2文档 (二级) -> 文档内分级/小节 (三/四级). Staging IDs for offline review.",
+  "tree": [
+    {
+      "name": "培生 初中數學與生活【教师资源 英文版】1A",
+      "mark": "PEARSON-MIA-1A",
+      "children": [
+        {
+          "name": "Additional Revision Exercises",
+          "mark": "1A-ADDREV",
+          "children": [
+            {
+              "name": "1A01 Basic Mathematics",
+              "mark": "1A-ADDREV-1A01",
+              "children": [
+                {
+                  "name": "Level 1",
+                  "mark": "addrev-1a01-l1",
+                  "staging_id": 3010201,
+                  "question_count": 22
+                },
+                {
+                  "name": "Level 2",
+                  "mark": "addrev-1a01-l2",
+                  "staging_id": 3010202,
+                  "question_count": 20
+                },
+                {
+                  "name": "Multiple Choice Questions",
+                  "mark": "addrev-1a01-mc",
+                  "staging_id": 3010203,
+                  "question_count": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Question Bank Word Files",
+          "mark": "1A-QBW",
+          "children": [
+            {
+              "name": "Ch.1 Basic Mathematics",
+              "mark": "1A-QBW-CH01",
+              "children": [
+                {
+                  "name": "Level 1 Questions",
+                  "mark": "1A-QBW-CH01-L1",
+                  "children": [
+                    {
+                      "name": "§1.1  More about H.C.F. and L.C.M.",
+                      "mark": "ch01-l1-s1.1",
+                      "staging_id": 3010101,
+                      "question_count": 24
+                    },
+                    {
+                      "name": "§1.2  More about Arithmetic Operations",
+                      "mark": "ch01-l1-s1.2",
+                      "staging_id": 3010102,
+                      "question_count": 40
+                    },
+                    {
+                      "name": "§1.3  Tests of Divisibility",
+                      "mark": "ch01-l1-s1.3",
+                      "staging_id": 3010103,
+                      "question_count": 9
+                    }
+                  ]
+                },
+                {
+                  "name": "Level 2 Questions",
+                  "mark": "1A-QBW-CH01-L2",
+                  "children": [
+                    {
+                      "name": "§1.1  More about H.C.F. and L.C.M.",
+                      "mark": "ch01-l2-s1.1",
+                      "staging_id": 3010104,
+                      "question_count": 21
+                    },
+                    {
+                      "name": "§1.2  More about Arithmetic Operations",
+                      "mark": "ch01-l2-s1.2",
+                      "staging_id": 3010105,
+                      "question_count": 29
+                    },
+                    {
+                      "name": "§1.3  Tests of Divisibility",
+                      "mark": "ch01-l2-s1.3",
+                      "staging_id": 3010106,
+                      "question_count": 10
+                    }
+                  ]
+                },
+                {
+                  "name": "Level 3 Questions",
+                  "mark": "1A-QBW-CH01-L3",
+                  "staging_id": 3010107,
+                  "question_count": 2
+                },
+                {
+                  "name": "Multiple Choice Questions",
+                  "mark": "1A-QBW-CH01-MC",
+                  "staging_id": 3010108,
+                  "question_count": 40
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
